@@ -1,0 +1,1399 @@
+{
+  "synced_at": "2026-12-13T02:06:04+00:00",
+  "count": 65,
+  "rooms": [
+    {
+      "code": "ohsint",
+      "title": "OhSINT",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Are you able to use open source intelligence to solve this challenge?",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/9c6bc7e6db746ea68ecaa99e328923f1.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Web",
+        "OSINT",
+        "Red teaming",
+        "Information gathering"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/ohsint"
+    },
+    {
+      "code": "googledorking",
+      "title": "Google Dorking",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Explaining how Search Engines work and leveraging them into finding hidden content!",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/24de724519d5a2f65efc6ae06fc2bbd9.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Web",
+        "OSINT",
+        "Information gathering"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/googledorking"
+    },
+    {
+      "code": "searchlightosint",
+      "title": "Searchlight - IMINT",
+      "category": "John the Ripper",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "OSINT challenges in the imagery intelligence category",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/cbd741886fe1f0902d60525c81378eab.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "John the Ripper",
+        "Hashcat",
+        "Red teaming"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/searchlightosint"
+    },
+    {
+      "code": "sakura",
+      "title": "Sakura Room",
+      "category": "Security operations",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Use a variety of OSINT techniques to solve this room created by the OSINT Dojo. ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/9a365314266266592078724ce18b248b.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Security operations"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/sakura"
+    },
+    {
+      "code": "dnsindetail",
+      "title": "DNS in Detail",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how DNS works and how it helps you access internet services.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/presec-room-image9.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Security analysis",
+        "Security operations"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/dnsindetail"
+    },
+    {
+      "code": "httpindetail",
+      "title": "HTTP in Detail",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about how you request content from a web server using the HTTP protocol",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/presec-room-image10.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Web",
+        "Burp Suite",
+        "Security analysis",
+        "Security operations"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/httpindetail"
+    },
+    {
+      "code": "windowsfundamentals1xbx",
+      "title": "Windows Fundamentals 1",
+      "category": "Windows",
+      "difficulty": "Info",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "In part 1 of the Windows Fundamentals module, we'll start our journey learning about the Windows desktop, the NTFS file system, UAC, the Control Panel, and more..",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/windowsfundamentals1xbx-1785241454665.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Wireshark",
+        "Exploitation",
+        "File system navigation",
+        "Security analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/windowsfundamentals1xbx"
+    },
+    {
+      "code": "windowsfundamentals2x0x",
+      "title": "Windows Fundamentals 2",
+      "category": "Windows",
+      "difficulty": "Info",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "In part 2 of the Windows Fundamentals module, discover more about System Configuration, UAC Settings, Resource Monitoring, the Windows Registry and more..",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/windowsfundamentals2x0x-1785241454868.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Windows",
+        "compmgmt",
+        "Device Manager",
+        "msinfo32",
+        "Resmon (Resource Manager)",
+        "Exploitation",
+        "File system navigation",
+        "Security analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/windowsfundamentals2x0x"
+    },
+    {
+      "code": "whatisnetworking",
+      "title": "What is Networking?",
+      "category": "Network troubleshooting",
+      "difficulty": "Info",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Begin learning the fundamentals of computer networking in this bite-sized and interactive module.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/presec-room-image4.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Network troubleshooting"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/whatisnetworking"
+    },
+    {
+      "code": "introtolan",
+      "title": "Intro to LAN",
+      "category": "Security analysis",
+      "difficulty": "Info",
+      "points": null,
+      "time_to_complete": 15,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about some of the technologies and designs that power private networks",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/presec-room-image5.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Security analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/introtolan"
+    },
+    {
+      "code": "osintchallengeiv",
+      "title": "Digital Footprint",
+      "category": "Challenge",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Beginner friendly OSINT Challenge",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5dbea226085ab6182a2ee0f7-1769446630867",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/osintchallengeiv"
+    },
+    {
+      "code": "operationslitherIU",
+      "title": "Operation Slither",
+      "category": "Challenge",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 20,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Follow the leads and find who's behind this operation.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5dbea226085ab6182a2ee0f7-1769446621066",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/operationslitherIU"
+    },
+    {
+      "code": "operatingsystemsintroduction",
+      "title": "Operating Systems: Introduction",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Explore the basics of operating systems and the core features that power your computer.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400208698-Room_Image-5.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Linux",
+        "File system navigation"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/operatingsystemsintroduction"
+    },
+    {
+      "code": "datarepresentation",
+      "title": "Data Representation",
+      "category": "General Cyber",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about how computers represent numbers and colors.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400279781-Room_Image-10.png",
+      "pov_tags": [],
+      "technology_tags": [
+        "General Cyber",
+        "base",
+        "encode",
+        "basics",
+        "binary",
+        "data",
+        "hexadecimal",
+        "computer",
+        "conversions",
+        "octal",
+        "segment 1",
+        "segment 2"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/datarepresentation"
+    },
+    {
+      "code": "dataencoding",
+      "title": "Data Encoding",
+      "category": "General Cyber",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how computer encodes characters, from ASCII to Unicode's UTF.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400285735-Room_Image-13.png",
+      "pov_tags": [],
+      "technology_tags": [
+        "General Cyber",
+        "encode",
+        "basics",
+        "data",
+        "unicode",
+        "computer",
+        "ASCII",
+        "encoding",
+        "utf-8",
+        "segment 1"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/dataencoding"
+    },
+    {
+      "code": "windowsbasics",
+      "title": "Windows Basics",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn to navigate Windows, manage files, and use essential system tools.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400216298-Room_Image-8.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Windows Defender",
+        "File system navigation"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/windowsbasics"
+    },
+    {
+      "code": "theciatriad",
+      "title": "The CIA Triad",
+      "category": "General Cyber",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Understand the CIA Triad and how it shapes cyber security mindset.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400312904-Room_Image-15.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "General Cyber",
+        "CIA",
+        "integrity",
+        "availability",
+        "Confidentiality",
+        "segment 1",
+        "segment 2"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/theciatriad"
+    },
+    {
+      "code": "cryptographyconcepts",
+      "title": "Cryptography Concepts",
+      "category": "N/A",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "This room provides an understanding of cryptography in our everyday digital encounters.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400321470-Room_Image-17.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "N/A",
+        "Cryptography"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/cryptographyconcepts"
+    },
+    {
+      "code": "offensivesecurityintrokKx12",
+      "title": "Offensive Security Intro",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 5,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Hack your first website (legally in a safe environment) and experience an ethical hacker's job.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5de96d9ca744773ea7ef8c00-1767868972234",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Web",
+        "dirb",
+        "Dirbuster",
+        "Application penetration testing",
+        "Red teaming",
+        "Penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/offensivesecurityintrokKx12"
+    },
+    {
+      "code": "missingperson",
+      "title": "Missing Person",
+      "category": "OSINT",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Use your OSINT skills to help the police track down a missing person.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/62ff64c3c859dc0042b2b9f6-1769691905491",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "OSINT"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/missingperson"
+    },
+    {
+      "code": "devdiaries",
+      "title": "Dev Diaries",
+      "category": "Challenge",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Hunt through online development traces to uncover what was left behind.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5dbea226085ab6182a2ee0f7-1769706952610",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/devdiaries"
+    },
+    {
+      "code": "searchskillscS",
+      "title": "Search Skills",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 15,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn to efficiently search the Internet and use specialised services and technical docs for information",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5de96d9ca744773ea7ef8c00-1773877192929",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/searchskillscS"
+    },
+    {
+      "code": "letter",
+      "title": "Letter",
+      "category": "OSINT",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Can you help us find out more about this letter?",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/62ff64c3c859dc0042b2b9f6-1776069056535",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "OSINT"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/letter"
+    },
+    {
+      "code": "waterbottle",
+      "title": "Water Bottle",
+      "category": "Challenge",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Track down a vanished water station using nothing but fragments of memory and OSINT.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5dbea226085ab6182a2ee0f7-1774958473025",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/waterbottle"
+    },
+    {
+      "code": "defensivesecurityintroexp",
+      "title": "Defensive Security Intro",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 10,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Get a taster for how cyber defenders stop a hacker in this interactive scenario",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5de96d9ca744773ea7ef8c00-1784059295216",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/defensivesecurityintroexp"
+    },
+    {
+      "code": "hh-thebrochure-081f3e36",
+      "title": "The Brochure",
+      "category": "N/A",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 20,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "The brochure's hero photo has an AI fingerprint. Follow the account that posted it, and the trail doesn't end at the hotel; it ends at someone the hotel never mentioned.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5e9c5d0148cf664325c8a075-1784923108816",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "N/A",
+        "OSINT",
+        "Enumeration"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/hh-thebrochure-081f3e36"
+    },
+    {
+      "code": "hh-overheardatbreakfast-6f01793c",
+      "title": "Overheard at Breakfast",
+      "category": "N/A",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Two strangers. One conversation. One profile they never meant to reveal.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5dbea226085ab6182a2ee0f7-1785251499374",
+      "pov_tags": [
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "technology_tags": [
+        "N/A",
+        "OSINT"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c"
+    },
+    {
+      "code": "linuxfundamentalspt15vm",
+      "title": "Linux Fundamentals (Pt1)",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 15,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Embark on the journey of learning the fundamentals of Linux. Learn to run some of the first essential commands on an interactive terminal.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/d066fbbcee6964c642bdca1630dc3e87a97e7cdc731ed746742ba9aaf0b9c239.5de96d9ca744773ea7ef8c00-1784795594756",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/linuxfundamentalspt15vm"
+    },
+    {
+      "code": "insideacomputerQwe",
+      "title": "Cold Boot",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "This room covers the basic components of a computer system.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773400154829-Room_Image.png",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/insideacomputerQwe"
+    },
+    {
+      "code": "careersincybersnwtz",
+      "title": "Careers in Cyber",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 10,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Discover the perks and your place within Cyber Security.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/8e875a7b45d0b70c5f7f6f8adbbf2794c0bfcd4858fa3bf4481dfffe4da7b56e.5de96d9ca744773ea7ef8c00-1782818141370",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/careersincybersnwtz"
+    },
+    {
+      "code": "geolocatingimages",
+      "title": "Geolocating Images",
+      "category": "Penetration testing",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Room to understand how to geolocate images",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/59bb6a64228a88219c0a9de1928226b8.jpeg",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Penetration testing",
+        "Red teaming",
+        "OSINT"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/geolocatingimages"
+    },
+    {
+      "code": "hydra",
+      "title": "Hydra",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about and use Hydra, a fast network logon cracker, to bruteforce and obtain a website's credentials. ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/69208399c3fe8b0416103c51e291e117.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Hydra",
+        "Network penetration testing",
+        "Red teaming",
+        "Penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/hydra"
+    },
+    {
+      "code": "blog",
+      "title": "Blog",
+      "category": "Linux",
+      "difficulty": "Medium",
+      "points": null,
+      "time_to_complete": 75,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Billy Joel made a Wordpress blog!  ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/618f1cc93596ff4082250bce9d869767.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Web",
+        "Penetration testing",
+        "Application penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/blog"
+    },
+    {
+      "code": "tutorial",
+      "title": "Tutorial",
+      "category": "General Cyber",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 15,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how to use a TryHackMe room to start your upskilling in cyber security.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/c916cc3206c2199f9b5e9db43d5a15e9.png",
+      "pov_tags": [],
+      "technology_tags": [
+        "General Cyber"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/tutorial"
+    },
+    {
+      "code": "gettingstarted",
+      "title": "Getting Started",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Get started with TryHackMe by hacking a fake social media website!",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/923112c47e9e684ca2e4f077e7830da5.jpeg",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Web",
+        "Brute force attacks",
+        "Code review",
+        "Directory enumeration"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/gettingstarted"
+    },
+    {
+      "code": "phishingemails1tryoe",
+      "title": "Phishing Analysis Fundamentals",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn all the components that make up an email. ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/66704dd0e54a1f39bff7b1a1-1735575404083",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Phishtool",
+        "Security analysis",
+        "Incident response",
+        "Static malware analysis",
+        "Email analysis",
+        "Dynamic malware analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/phishingemails1tryoe"
+    },
+    {
+      "code": "phishingemails2rytmuv",
+      "title": "Phishing Emails in Action ",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn the different indicators of phishing attempts by examining actual phishing emails. ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/dcee6ebae40a07669dbec48b3c7f0a61.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Phishtool",
+        "URLScan.io",
+        "Security analysis",
+        "Incident response",
+        "Static malware analysis",
+        "Email analysis",
+        "Dynamic malware analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/phishingemails2rytmuv"
+    },
+    {
+      "code": "passiverecon",
+      "title": "Passive Reconnaissance",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about the essential tools for passive reconnaissance, such as whois, nslookup, and dig.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/66704dd0e54a1f39bff7b1a1-1735574284071",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Information gathering",
+        "Reconnaissance",
+        "OSINT",
+        "Domain enumeration",
+        "Subdomain enumeration"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/passiverecon"
+    },
+    {
+      "code": "metasploitintro",
+      "title": "Metasploit: Introduction ",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "An introduction to the main components of the Metasploit Framework. ",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/metasploitintro-1785241448337.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "pattern_create",
+        "pattern_offset",
+        "Red teaming",
+        "Vulnerability analysis",
+        "Exploit development"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/metasploitintro"
+    },
+    {
+      "code": "lofi",
+      "title": "Lo-Fi",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 5,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Want to hear some lo-fi beats, to relax or study to? We've got you covered!",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5de96d9ca744773ea7ef8c00-1737110160739",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/lofi"
+    },
+    {
+      "code": "introtosiem",
+      "title": "Introduction to SIEM",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 120,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn the fundamentals of SIEM and explore its features and functionality.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/introtosiem-1785241446199.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Splunk",
+        "Event Viewer NEW",
+        "Qrader",
+        "Security operations",
+        "Incident response",
+        "Incident handling",
+        "Detection engineering",
+        "SIEM engineering",
+        "Endpoint security monitoring"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/introtosiem"
+    },
+    {
+      "code": "securityprinciples",
+      "title": "Security Principles",
+      "category": "Security analysis",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 90,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about the security triad and common security models and principles.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/securityprinciples-1785241452480.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Security analysis",
+        "Threat modelling"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/securityprinciples"
+    },
+    {
+      "code": "windowscommandline",
+      "title": "Windows Command Line",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn the essential Windows commands.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/windowscommandline-1785241454442.png",
+      "pov_tags": [],
+      "technology_tags": [
+        "Windows"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/windowscommandline"
+    },
+    {
+      "code": "networkingconcepts",
+      "title": "Networking Concepts",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about the ISO OSI model and the TCP/IP protocol suite.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/networkingconcepts-1785241449058.png",
+      "pov_tags": [],
+      "technology_tags": [
+        "Linux",
+        "Wireshark"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/networkingconcepts"
+    },
+    {
+      "code": "socfundamentals",
+      "title": "SOC Fundamentals",
+      "category": "Security operations",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about the SOC team and their processes.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/socfundamentals-1785241452900.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Security operations",
+        "Security analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/socfundamentals"
+    },
+    {
+      "code": "cyberchefbasics",
+      "title": "CyberChef: The Basics",
+      "category": "CyberChef",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "This room is an introduction to CyberChef, the Swiss Army knife for cyber security professionals.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/1773339692582-cyberchefbasics.png",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "CyberChef",
+        "Security analysis"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/cyberchefbasics"
+    },
+    {
+      "code": "cryptographybasics",
+      "title": "Cryptography Basics",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn the basics of cryptography and symmetric encryption.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/cryptographybasics-1785241444536.png",
+      "pov_tags": [
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Cryptography"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/cryptographybasics"
+    },
+    {
+      "code": "training",
+      "title": "Training Impact on Teams",
+      "category": "General Cyber",
+      "difficulty": "Info",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Discover the impact of training on teams and organisations.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/training-1785241453838.png",
+      "pov_tags": [
+        "Blue",
+        "Purple",
+        "Red"
+      ],
+      "technology_tags": [
+        "General Cyber",
+        "Penetration Tester/ Red Team",
+        "Security Analyst/ Blue Team",
+        "Security Engineer",
+        "cyber security training",
+        "security training",
+        "tryhackme"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/training"
+    },
+    {
+      "code": "webapplicationbasics",
+      "title": "Web Application Basics",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 120,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn the basics of web applications: HTTP, URLs, request methods, response codes, and headers.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/webapplicationbasics-1785241454064.png",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Web",
+        "Burp Suite",
+        "Application security engineering",
+        "Application penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/webapplicationbasics"
+    },
+    {
+      "code": "phishingbasics",
+      "title": "Phishing Basics",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 45,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Explore phishing techniques and tools for penetration testing.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/62ff64c3c859dc0042b2b9f6-1775735976220",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "The Social-Engineer Toolkit (SET)",
+        "Penetration testing",
+        "Phishing",
+        "Social engineering",
+        "Adversary emulation"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/phishingbasics"
+    },
+    {
+      "code": "phishing-aoc2025-h2tkye9fzU",
+      "title": "Phishing - Merry Clickmas",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how to use the Social-Engineer Toolkit to send phishing emails.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/6645aa8c024f7893371eb7ac-1761822143495",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "The Social-Engineer Toolkit (SET)",
+        "Phishing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/phishing-aoc2025-h2tkye9fzU"
+    },
+    {
+      "code": "phishingpond",
+      "title": "The Phishing Pond",
+      "category": "Challenge",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 15,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Catch the phish before the phish catches you.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5ed5961c6276df568891c3ea-1760641167286",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/phishingpond"
+    },
+    {
+      "code": "spottingphishing-aoc2025-r2g4f6s8l0",
+      "title": "Phishing - Phishmas Greetings",
+      "category": "Web",
+      "difficulty": "Medium",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how to spot phishing emails from Malhare's Eggsploit Bunnies sent to TBFC users.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/68dac5d6d4d4f23175b3296f-1761321790052",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Web",
+        "Phishing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/spottingphishing-aoc2025-r2g4f6s8l0"
+    },
+    {
+      "code": "owasptopten2025one",
+      "title": "OWASP Top 10 2025: IAAA Failures",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about A01, A07, and A09 in how they related to failures in the applied IAAA model.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/owasptopten2025one-1785241451372.png",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/owasptopten2025one"
+    },
+    {
+      "code": "owasptopten2025two",
+      "title": "OWASP Top 10 2025: Application Design Flaws",
+      "category": "Walkthrough",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn about A02, A03, A06, and A10 and how they related to design flaws in the application.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/owasptopten2025two-1785241451787.png",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/owasptopten2025two"
+    },
+    {
+      "code": "promptengineeringaisec",
+      "title": "Prompt Engineering",
+      "category": "Artificial intelligence",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn how LLMs process text and craft effective prompts for security and adversarial testing.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/6228f0d4ca8e57005149c3e3-1775820505806",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Artificial intelligence",
+        "Prompt injection"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/promptengineeringaisec"
+    },
+    {
+      "code": "guidedpentestweb",
+      "title": "Guided Pentest: Web",
+      "category": "Web",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Learn web app pentesting by chaining vulnerabilities from recon to full server compromise.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/62a7685ca6e7ce005d3f3afe-1779358981056",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Web",
+        "Nmap",
+        "Gobuster",
+        "Application penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/guidedpentestweb"
+    },
+    {
+      "code": "cachemeoutside",
+      "title": "Cache Me Outside",
+      "category": "OSINT",
+      "difficulty": "Medium",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Can you find this ex hacker turned outdoorsman?",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/62ff64c3c859dc0042b2b9f6-1778161046848",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "OSINT"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/cachemeoutside"
+    },
+    {
+      "code": "contentdiscoveryx",
+      "title": "Content Discovery",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Discover hidden web content using manual techniques, OSINT, and Gobuster enumeration.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/691e303c8bb7e99b93a58132-1778746486881",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Web",
+        "dirb",
+        "Gobuster",
+        "ffuf",
+        "OSINT",
+        "Enumeration",
+        "Brute force attacks"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/contentdiscoveryx"
+    },
+    {
+      "code": "snowtrail",
+      "title": "Snow Trail",
+      "category": "Challenge",
+      "difficulty": "Medium",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "challenge",
+      "description": "Join McSkidy as she takes back her deserted office and learns which devices are best suited to which tasks.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/663793a00c66bf1e09d583e1-1794914325356",
+      "pov_tags": [],
+      "technology_tags": [],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/snowtrail"
+    },
+    {
+      "code": "introtonetworking",
+      "title": "Introductory Networking",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 20,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "An introduction to networking theory and basic networking tools",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/95164927092fe0fc3e9f142aea05267a.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Linux",
+        "Penetration testing",
+        "Network penetration testing",
+        "Red teaming"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/introtonetworking"
+    },
+    {
+      "code": "furthernmap",
+      "title": "Nmap",
+      "category": "Nmap",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 50,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "An in depth look at scanning with Nmap, a powerful network scanning tool.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/5d653d7a4e8a1a6d98379168cfc30ac0.png",
+      "pov_tags": [
+        "Purple"
+      ],
+      "technology_tags": [
+        "Nmap",
+        "Penetration testing",
+        "Red teaming"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/furthernmap"
+    },
+    {
+      "code": "guidedpentestinfrastructure",
+      "title": "Guided Pentest: Infrastructure",
+      "category": "Linux",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 60,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Understand the steps involved in a real-life pentest and follow them to compromise your target.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/6989b1062386d3517f652edd-1778494472489",
+      "pov_tags": [
+        "Red"
+      ],
+      "technology_tags": [
+        "Linux",
+        "Nmap",
+        "Metasploit Framework",
+        "Network penetration testing",
+        "Penetration testing"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/guidedpentestinfrastructure"
+    },
+    {
+      "code": "passwordsecurity-aoc2026-vo0cxhha12",
+      "title": "Key Under the Mat",
+      "category": "Password attacks",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "Save Wareville from weak passwords on the elves’ accounts.",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/66a0fc10eedec6c761912ac0-1795195008048",
+      "pov_tags": [],
+      "technology_tags": [
+        "Password attacks"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12"
+    },
+    {
+      "code": "useraccounts-aoc2026-cynuneio91",
+      "title": "Who's Home?",
+      "category": "Windows",
+      "difficulty": "Easy",
+      "points": null,
+      "time_to_complete": 30,
+      "free_to_use": true,
+      "type": "walkthrough",
+      "description": "McSkidy isn't alone in Wareville. Can she find out who's home by assessing user accounts?",
+      "image_url": "https://cdn-images.tryhackme.com/room-icons/6228f0d4ca8e57005149c3e3-1794583718136",
+      "pov_tags": [
+        "Blue"
+      ],
+      "technology_tags": [
+        "Windows",
+        "Windows Event Viewer"
+      ],
+      "completed_at": null,
+      "url": "https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91"
+    }
+  ]
+}

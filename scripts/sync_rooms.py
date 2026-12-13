@@ -88,8 +88,40 @@ def profile_params(user_id):
 
 # ---------------------------------------------------------------- fetch
 
-def fetch_page(session, params, page, limit):
+JINA_PREFIX = "https://r.jina.ai/"
+
+
+def fetch_page(session, params, page, limit, use_proxy=False):
     params = {**params, "limit": limit, "page": page}
+
+    if use_proxy:
+        # r.jina.ai busca a URL e devolve o corpo como texto; o JSON cru
+        # vem depois do cabeçalho "Markdown Content:".
+        from urllib.parse import urlencode
+
+        url = f"{JINA_PREFIX}{API_URL}?{urlencode(params)}"
+        resp = session.get(url, timeout=60)
+        if resp.status_code != 200:
+            raise CheckpointError(f"proxy jina HTTP {resp.status_code}")
+        text = resp.text
+        idx = text.find("{")
+        if idx == -1:
+            raise CheckpointError("proxy jina não retornou JSON")
+        try:
+            payload = json.loads(text[idx:])
+        except json.JSONDecodeError:
+            raise CheckpointError("proxy jina: JSON inválido")
+        # Com Accept: application/json o jina devolve um envelope próprio:
+        # {"code":200,"data":{"content":"<json da API como string>"}}
+        inner = (payload.get("data") or {}).get("content")
+        if isinstance(inner, str):
+            try:
+                payload = json.loads(inner)
+            except json.JSONDecodeError:
+                raise CheckpointError("proxy jina: content não é JSON")
+        _check_docs(payload, page)
+        return payload
+
     resp = session.get(API_URL, params=params, timeout=30)
 
     if resp.status_code == 429:
@@ -99,17 +131,29 @@ def fetch_page(session, params, page, limit):
     if not resp.text.lstrip().startswith(("{", "[")):
         raise CheckpointError("resposta HTML (checkpoint de verificação)")
     try:
-        return resp.json()
+        payload = resp.json()
     except json.JSONDecodeError:
         raise CheckpointError("resposta não é JSON válido")
+    _check_docs(payload, page)
+    return payload
+
+
+def _check_docs(payload, page):
+    """Página 1 sem docs = resposta transitória/inválida, não 'zero rooms'."""
+    if not isinstance(payload, dict):
+        return
+    data = payload.get("data") or {}
+    if page == 1 and not data.get("docs"):
+        raise CheckpointError("página 1 retornou 0 rooms (resposta inesperada)")
 
 
 class CheckpointError(Exception):
     pass
 
 
-def fetch_all_rooms(user_id, page_limit, delay):
+def fetch_all_rooms(user_id, page_limit, delay, force_proxy=False):
     params = profile_params(user_id)
+    use_proxy = force_proxy
     session = requests.Session()
     session.headers.update(
         {
@@ -124,9 +168,22 @@ def fetch_all_rooms(user_id, page_limit, delay):
         attempt = 0
         while True:
             try:
-                payload = fetch_page(session, params, page, page_limit)
+                payload = fetch_page(session, params, page, page_limit, use_proxy)
                 break
             except CheckpointError as exc:
+                # Se a chamada direta falhou, tenta uma vez via proxy jina
+                # antes de entrar no backoff — o checkpoint da Vercel é
+                # contornado pelo IP do leitor.
+                if not use_proxy:
+                    try:
+                        payload = fetch_page(
+                            session, params, page, page_limit, use_proxy=True
+                        )
+                        use_proxy = True
+                        print("  (via proxy r.jina.ai)")
+                        break
+                    except CheckpointError as proxy_exc:
+                        exc = f"{exc}; proxy: {proxy_exc}"
                 attempt += 1
                 if attempt > MAX_RETRIES:
                     sys.exit(
@@ -182,12 +239,18 @@ def normalize_room(doc):
     code = first_key(doc, "code", "path_code", "room_code", "slug")
     title = first_key(doc, "title", "name", "room_name") or code or "Sem título"
     room_type = first_key(doc, "type", "kind")
+    tech_tags = doc.get("technologyTags") or []
+    # A API não expõe "categoria" temática; usa a primeira technologyTag
+    # como categoria do diretório (ex.: Web, Linux, OSINT).
     category = (
         first_key(doc, "category", "category_name", "tag")
+        or (tech_tags[0] if tech_tags else None)
         or (room_type.title() if room_type else None)
         or "Outros"
     )
     difficulty = first_key(doc, "difficulty", "level", "difficulty_level") or "N/A"
+    if isinstance(difficulty, str) and difficulty.isalpha():
+        difficulty = difficulty.capitalize()
     points = first_key(doc, "points", "score", "max_points")
     time_to_complete = first_key(doc, "timeToComplete", "time_to_complete")
     free_to_use = first_key(doc, "freeToUse", "free_to_use")
@@ -206,6 +269,10 @@ def normalize_room(doc):
         "time_to_complete": time_to_complete,
         "free_to_use": free_to_use,
         "type": room_type,
+        "description": doc.get("description"),
+        "image_url": doc.get("imageURL"),
+        "pov_tags": doc.get("povTags") or [],
+        "technology_tags": tech_tags,
         "completed_at": completed_at,
         "url": url,
     }
@@ -332,6 +399,11 @@ def main():
     )
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--no-readme", action="store_true")
+    parser.add_argument(
+        "--proxy",
+        action="store_true",
+        help="força o uso do proxy r.jina.ai (contorna o checkpoint da Vercel)",
+    )
     args = parser.parse_args()
 
     cfg = load_config()
@@ -340,7 +412,8 @@ def main():
     delay = float(cfg.get("request_delay_seconds", 2))
 
     print(f"Buscando rooms concluídas (user_id={user_id})...")
-    docs = fetch_all_rooms(user_id, page_limit, delay)
+    force_proxy = args.proxy or bool(cfg.get("use_proxy"))
+    docs = fetch_all_rooms(user_id, page_limit, delay, force_proxy=force_proxy)
     rooms = [normalize_room(d) for d in docs]
     print(f"{len(rooms)} rooms encontradas.")
 

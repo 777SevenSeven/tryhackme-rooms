@@ -55,7 +55,7 @@ def collect_rooms():
                 "completed_at": fm.get("completed_at") or "",
                 "status": fm.get("status") or "",
                 "url": fm.get("url") or "",
-                "path": md.relative_to(ROOT).as_posix(),
+                "path": md.relative_to(ROOMS_DIR).as_posix(),
             }
         )
     return rooms
