@@ -3,6 +3,7 @@ name: "ROOM_NAME"
 platform: TryHackMe
 category: "CATEGORY"
 difficulty: "DIFFICULTY"
+type: "TYPE"
 status: completed
 points:
 completed_at: "DATE_COMPLETED"

@@ -19,10 +19,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build_index import build_index  # noqa: E402
 
-CATEGORIES = [
-    "linux", "windows", "web", "networking", "forensics", "crypto",
-    "reversing", "privesc", "soc", "cloud", "misc",
-]
 TEMPLATE = ROOT / "templates" / "room-template.md"
 ROOMS_DIR = ROOT / "rooms"
 
@@ -37,15 +33,19 @@ def slugify(text):
 def main():
     p = argparse.ArgumentParser(description="Scaffold de writeup de room THM")
     p.add_argument("room", help="Nome da room como aparece no TryHackMe")
-    p.add_argument("-c", "--category", default="misc", choices=CATEGORIES)
+    p.add_argument("-c", "--category", default="misc", help="Categoria/tema (metadado)")
     p.add_argument("-d", "--difficulty", default="Easy")
+    p.add_argument("-t", "--type", default="walkthrough",
+                   choices=["walkthrough", "challenge", "other"],
+                   help="Modalidade da room (define a pasta)")
     p.add_argument("--os", dest="target_os", default="")
     p.add_argument("--slug", help="Slug da room na URL (default: derivado do nome)")
     p.add_argument("--force", action="store_true", help="Sobrescrever se existir")
     args = p.parse_args()
 
     slug = args.slug or slugify(args.room)
-    dest_dir = ROOMS_DIR / slugify(args.category)
+    diff = args.difficulty if args.difficulty.isalpha() else "unclassified"
+    dest_dir = ROOMS_DIR / slugify(diff) / slugify(args.type)
     dest = dest_dir / f"{slugify(args.room)}-{slug}.md"
 
     if dest.exists() and not args.force:
@@ -61,6 +61,7 @@ def main():
         ("ROOM_SLUG", slug),
         ("CATEGORY", args.category),
         ("DIFFICULTY", args.difficulty),
+        ("TYPE", args.type),
         ("DATE_COMPLETED", today),
         ("TARGET_OS", args.target_os or "-"),
     ):

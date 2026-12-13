@@ -51,6 +51,8 @@ def collect_rooms():
                 "name": fm.get("name") or md.stem,
                 "category": fm.get("category") or "Outros",
                 "difficulty": fm.get("difficulty") or "N/A",
+                "room_type": fm.get("type") or "-",
+                "duration_minutes": fm.get("duration_minutes") or "",
                 "points": fm.get("points") or None,
                 "completed_at": fm.get("completed_at") or "",
                 "status": fm.get("status") or "",
@@ -61,27 +63,69 @@ def collect_rooms():
     return rooms
 
 
+def _fmt_duration(minutes):
+    try:
+        m = int(minutes)
+    except (TypeError, ValueError):
+        return "-"
+    if m >= 60 and m % 60 == 0:
+        return f"{m // 60}h"
+    if m >= 60:
+        return f"{m // 60}h{m % 60:02d}"
+    return f"{m}min"
+
+
 def build_index(username=None):
     rooms = collect_rooms()
-    rooms.sort(key=lambda r: (str(r["category"]).lower(), str(r["name"]).lower()))
+    rooms.sort(key=lambda r: (str(r["difficulty"]).lower(), str(r["room_type"]).lower(), str(r["name"]).lower()))
 
     lines = [
         "# Rooms Concluídas",
         "",
         f"Total: **{len(rooms)}** rooms",
         "",
-        "| Room | Categoria | Dificuldade | Pontos | Concluída em | Arquivo | Link |",
-        "|---|---|---|---:|---|---|---|",
+        "## Estatísticas",
+        "",
+    ]
+
+    by_diff, by_type, by_cat = {}, {}, {}
+    total_minutes = 0
+    for r in rooms:
+        by_diff[r["difficulty"]] = by_diff.get(r["difficulty"], 0) + 1
+        by_type[r["room_type"]] = by_type.get(r["room_type"], 0) + 1
+        by_cat[r["category"]] = by_cat.get(r["category"], 0) + 1
+        try:
+            total_minutes += int(r["duration_minutes"] or 0)
+        except (TypeError, ValueError):
+            pass
+
+    lines.append("**Por dificuldade:** " + ", ".join(
+        f"{k}: {v}" for k, v in sorted(by_diff.items(), key=lambda x: -x[1])
+    ))
+    lines.append("**Por modalidade:** " + ", ".join(
+        f"{k}: {v}" for k, v in sorted(by_type.items(), key=lambda x: -x[1])
+    ))
+    lines.append("**Tempo estimado total:** " + _fmt_duration(total_minutes))
+    lines += [
+        "",
+        "**Top categorias:** " + ", ".join(
+            f"{k} ({v})" for k, v in sorted(by_cat.items(), key=lambda x: -x[1])[:10]
+        ),
+        "",
+        "## Índice",
+        "",
+        "| Room | Dificuldade | Tipo | Categoria | Duração | Arquivo | Link |",
+        "|---|---|---|---|---:|---|---|",
     ]
     for r in rooms:
         pts = r["points"] if r["points"] else "-"
-        done = r["completed_at"] or "-"
+        dur = _fmt_duration(r["duration_minutes"])
         name = str(r["name"]).replace("|", "\\|")
         link = f"[{r['path'].split('/')[-1]}]({r['path']})"
         thm = f"[THM]({r['url']})" if r["url"] else "-"
         lines.append(
-            f"| {name} | {r['category']} | {r['difficulty']} | {pts} | "
-            f"{done} | {link} | {thm} |"
+            f"| {name} | {r['difficulty']} | {r['room_type']} | {r['category']} | "
+            f"{dur} | {link} | {thm} |"
         )
     lines += [
         "",

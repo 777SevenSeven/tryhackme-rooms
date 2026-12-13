@@ -245,7 +245,6 @@ def normalize_room(doc):
     category = (
         first_key(doc, "category", "category_name", "tag")
         or (tech_tags[0] if tech_tags else None)
-        or (room_type.title() if room_type else None)
         or "Outros"
     )
     difficulty = first_key(doc, "difficulty", "level", "difficulty_level") or "N/A"
@@ -292,6 +291,14 @@ def split_frontmatter(text):
     return fm, body
 
 
+def room_dirs(room):
+    """rooms/<dificuldade>/<modalidade>/ — ex.: easy/walkthrough."""
+    diff = room["difficulty"]
+    diff_dir = slugify(diff) if isinstance(diff, str) and diff.isalpha() else "unclassified"
+    type_dir = slugify(room["type"]) if room.get("type") else "other"
+    return diff_dir, type_dir
+
+
 def build_frontmatter(room):
     lines = [
         "---",
@@ -299,8 +306,11 @@ def build_frontmatter(room):
         "platform: TryHackMe",
         f'category: "{room["category"]}"',
         f'difficulty: "{room["difficulty"]}"',
+        f'type: "{room.get("type") or "other"}"',
         "status: completed",
     ]
+    if room.get("time_to_complete") is not None:
+        lines.append(f'duration_minutes: {room["time_to_complete"]}')
     if room["points"] is not None:
         lines.append(f'points: {room["points"]}')
     if room["completed_at"]:
@@ -345,10 +355,10 @@ def default_body(room):
 
 
 def write_room_file(room, dry_run):
-    cat_dir = slugify(room["category"])
+    diff_dir, type_dir = room_dirs(room)
     fname = f"{slugify(room['title'])}-{slugify(room['code'] or '')}.md"
     fname = fname.strip("-") + ".md" if not fname.endswith(".md") else fname
-    path = ROOMS_DIR / cat_dir / fname
+    path = ROOMS_DIR / diff_dir / type_dir / fname
 
     body = None
     if path.exists():

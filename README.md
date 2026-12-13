@@ -15,8 +15,10 @@ tryhackme-rooms/
 ├── data/
 │   └── rooms.json         # dump JSON de todas as rooms sincronizadas
 ├── rooms/
-│   ├── README.md          # índice gerado (tabela de todas as rooms)
-│   └── <categoria>/       # um .md por room concluída
+│   ├── README.md          # índice + estatísticas gerados
+│   └── <dificuldade>/     # easy/ info/ medium/ hard/ insane/ unclassified/
+│       └── <modalidade>/  # walkthrough/ challenge/ other/
+│           └── *.md       # um arquivo por room concluída
 ├── templates/
 │   └── room-template.md   # template de writeup (recon -> foothold -> privesc)
 └── scripts/
@@ -56,7 +58,7 @@ tryhackme-rooms/
 Se a API estiver bloqueada ou você quiser criar a room antes do sync:
 
 ```bash
-python scripts/new_room.py "Nome da Room" -c linux -d Easy --slug slug-da-room
+python scripts/new_room.py "Nome da Room" -d Easy -t walkthrough -c linux --slug slug-da-room
 ```
 
 Isso cria `rooms/<categoria>/<nome>-<slug>.md` a partir do template e

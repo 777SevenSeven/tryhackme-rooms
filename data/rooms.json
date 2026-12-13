@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-13T02:06:04+00:00",
+  "synced_at": "2026-12-13T02:14:14+00:00",
   "count": 65,
   "rooms": [
     {
@@ -229,7 +229,7 @@
     {
       "code": "osintchallengeiv",
       "title": "Digital Footprint",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 60,
@@ -245,7 +245,7 @@
     {
       "code": "operationslitherIU",
       "title": "Operation Slither",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 20,
@@ -453,7 +453,7 @@
     {
       "code": "devdiaries",
       "title": "Dev Diaries",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 30,
@@ -469,7 +469,7 @@
     {
       "code": "searchskillscS",
       "title": "Search Skills",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 15,
@@ -505,7 +505,7 @@
     {
       "code": "waterbottle",
       "title": "Water Bottle",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 60,
@@ -521,7 +521,7 @@
     {
       "code": "defensivesecurityintroexp",
       "title": "Defensive Security Intro",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 10,
@@ -582,7 +582,7 @@
     {
       "code": "linuxfundamentalspt15vm",
       "title": "Linux Fundamentals (Pt1)",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 15,
@@ -598,7 +598,7 @@
     {
       "code": "insideacomputerQwe",
       "title": "Cold Boot",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 60,
@@ -614,7 +614,7 @@
     {
       "code": "careersincybersnwtz",
       "title": "Careers in Cyber",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 10,
@@ -1113,7 +1113,7 @@
     {
       "code": "phishingpond",
       "title": "The Phishing Pond",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 15,
@@ -1150,7 +1150,7 @@
     {
       "code": "owasptopten2025one",
       "title": "OWASP Top 10 2025: IAAA Failures",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 30,
@@ -1166,7 +1166,7 @@
     {
       "code": "owasptopten2025two",
       "title": "OWASP Top 10 2025: Application Design Flaws",
-      "category": "Walkthrough",
+      "category": "Outros",
       "difficulty": "Easy",
       "points": null,
       "time_to_complete": 30,
@@ -1273,7 +1273,7 @@
     {
       "code": "snowtrail",
       "title": "Snow Trail",
-      "category": "Challenge",
+      "category": "Outros",
       "difficulty": "Medium",
       "points": null,
       "time_to_complete": 60,
