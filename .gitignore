@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Segredos / sessão (nunca commitar cookies)
+.env
+session.json
+cookies.txt
